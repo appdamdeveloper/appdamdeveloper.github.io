@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.dralyaa.clinic",
+      "sha256_cert_fingerprints": [
+        "55:83:13:FE:85:C2:36:AF:00:51:25:1D:60:51:2C:D1:A4:09:81:41:DA:8B:E2:E1:57:2B:C5:91:EA:35:A9:D3"
+      ]
+    }
+  }
+]
